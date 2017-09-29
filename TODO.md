@@ -1,6 +1,6 @@
-#Low-priority:
+# Low-priority:
 * Equalize the height of subregions
 * Enumerate inputs, outputs, arguments, and results
-* Enhance port size 
-#High-priority:
+* Enhance port size
+# High-priority:
 
